@@ -1,4 +1,4 @@
-# robots.txt con bots de IA explicados (noviembre de 2026)
+# robots.txt con bots de IA explicados (diciembre de 2026)
 #
 # Primera decisión: ¿quieres que las IA te citen en sus respuestas?
 # Para eso tienen que poder leerte los bots de BÚSQUEDA.
@@ -13,7 +13,8 @@
 #      de búsqueda con IA por "Disallow: /". Las IA dejarán de citarte.
 #      Para salir también de las AI Overviews y del AI Mode de Google,
 #      robots.txt no sirve (usan Googlebot): usa el control de IA
-#      generativa de la configuración de Search Console.
+#      generativa de la configuración de Search Console (si te
+#      excluyes, tampoco sales destacado como favorito en ellas).
 #
 # Cómo funciona robots.txt (RFC 9309): cada bot obedece SOLO al grupo
 # más específico que lo nombra. Si un bot tiene grupo propio, ignora
@@ -47,6 +48,12 @@ Allow: /wp-admin/admin-ajax.php
 # el agente de Google que navega y hace tareas por el usuario. Si
 # necesitas bloquearlos de verdad, hazlo en el firewall o en el CDN.
 #
+# Los navegadores de agente ni siquiera leen este archivo: son
+# navegadores de verdad que la IA maneja por el usuario. El de ChatGPT
+# firma sus peticiones (Web Bot Auth) y Claude-Agent sale de IP
+# publicadas. Si quieres que los agentes compren o reserven en tu web,
+# déjalos pasar en el firewall o en el CDN; si no, bloquéalos allí.
+#
 # Si anuncias en ChatGPT (en España desde agosto de 2026; también en
 # México, Argentina, Colombia, Chile o Perú), no bloquees OAI-AdsBot:
 # revisa las páginas de destino de tus anuncios.
@@ -70,7 +77,11 @@ Allow: /wp-admin/admin-ajax.php
 # Para excluirte solo de las funciones de IA de Google, usa el control
 # de IA generativa de Search Console, no robots.txt. En Bing, a partir
 # del 1 de febrero de 2027, el uso en respuestas de IA (grounding) se
-# decide página a página, no en robots.txt.
+# decide página a página, no en robots.txt, con una metaetiqueta:
+#   <meta name="Bingbot" content="ai-grounding:disallow">
+# o con ai-grounding:disallowextended (sigues en Copilot y en Bing,
+# pero no en los servicios que Microsoft da a terceros). También vale
+# la cabecera X-Robots-Tag. Si no pones nada, se permite.
 
 # --- BOTS DE ENTRENAMIENTO (te leen para entrenar modelos) ---
 # Postura A (permitir): deja este bloque comentado. Sin regla, entran.
@@ -141,5 +152,7 @@ Sitemap: https://ejemplo.com/sitemap.xml
 # - Apple: https://support.apple.com/en-us/119829
 # - Amazon: https://developer.amazon.com/amazonbot
 # - Microsoft (Bing): https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d
+# - Navegador de ChatGPT (Web Bot Auth): https://developers.openai.com/commerce/agent-access
+# - Navegador de Claude (Claude-Agent): https://support.claude.com/en/articles/18234133
 # - Señal común de entrenamiento: https://developers.google.com/search/blog/2026/10/ai-training-control
 # - Content Signals: https://blog.cloudflare.com/content-signals-policy/
