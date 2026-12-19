@@ -80,6 +80,7 @@ Ojo: se probó con los motores de 2023, en parte simulados.
 - En Francia, las AI Overviews llegaron el 22 de julio de 2026. Tres meses después, las búsquedas con AI Overview habían perdido un 24,4 % neto de CTR frente a las que no la tenían, y ninguna posición se libró (Ahrefs, 31.612 palabras clave, de junio a octubre de 2026). En los primeros nueve días, la caída ya era del 23,1 %. Es lo más parecido que hay a lo que vivió España, donde llegaron en marzo de 2025.
 - Aun así, aparecer dentro del resumen ayuda: las marcas citadas en la AI Overview tuvieron más del doble de CTR que las no citadas (Seer Interactive, 2026).
 - El tráfico que mandan los asistentes de IA sigue siendo pequeño: el 0,60 % de las visitas en noviembre de 2026, frente al 26,57 % de los buscadores (Ahrefs, 126.535 webs).
+- Pero esas pocas visitas pueden valer más. En las tiendas online de EE. UU., las visitas que llegaban desde una IA convirtieron un 72 % mejor que el resto en el Cyber Monday de 2026, frente al 17 % de ventaja de un año antes. Y el tráfico desde la IA creció un 91 % (Adobe, más de un billón de visitas a tiendas de EE. UU.). Adobe vende herramientas de analítica, y son datos de comercio en EE. UU.: no tienen por qué valer para otros sectores ni para España.
 - Desde diciembre de 2026 puedes comprobarlo con tus propios datos: Search Console muestra clics y CTR de las AI Overviews y del AI Mode.
 
 ### 8. Medir una vez no sirve
@@ -180,8 +181,10 @@ Son prácticas engañosas, los motores las persiguen y, si las usa todo el mundo
 - Ahrefs (2026). Tráfico de IA frente a buscadores (se actualiza cada mes). https://ahrefs.com/benchmarks/ai-vs-search
 - Seer Interactive (2026). Impacto de las AI Overviews en el CTR. https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update
 - SparkToro y Gumshoe (2026). Consistencia de las recomendaciones de marcas de las IA. https://sparktoro.com/blog/2026/01/
+- Adobe (2026). Cyber Monday 2026: tráfico y conversión desde la IA en tiendas de EE. UU. https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record
 
 ### Fuentes oficiales
 
 - Google (diciembre de 2026). *How to be heard within the AI search conversation*. https://developers.google.com/search/blog/2026/12/the-ai-search-conversation
 - Google. Guía para optimizar para las funciones de IA generativa de la Búsqueda. https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- Microsoft Advertising (diciembre de 2026). *GEO in 2026: What's changed, what still works*. https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works

@@ -2,7 +2,7 @@
 
 Qué ha cambiado en el GEO desde la revisión anterior del repositorio. Cada punto enlaza a su fuente oficial; los cambios ya están aplicados en la checklist, las plantillas y el resumen de la investigación.
 
-## Diciembre de 2026 (revisión del 9 de diciembre)
+## Diciembre de 2026 (revisiones del 9 y del 19 de diciembre)
 
 ### Google
 
@@ -24,6 +24,8 @@ Qué ha cambiado en el GEO desde la revisión anterior del repositorio. Cada pun
 
 ### Microsoft
 
+- **Guía de GEO de Microsoft** (9 de diciembre). Lo básico del SEO sigue siendo la base: rastreo, indexación, sitemaps y enlaces. Los tres fallos que Microsoft ve una y otra vez son un robots.txt que bloquea lo que no debe, un CDN o un firewall que frena a Bingbot y un `noindex` puesto por error. Los agentes deciden con datos que puedan comprobar: pon cada afirmación con su condición al lado, deja lo importante en texto HTML y no solo en imágenes o PDF, y mantén al día precio, disponibilidad y plazo de entrega (IndexNow ayuda). Ya aplicado en la [checklist](checklist-geo.md). [Fuente](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works)
+- **Panel de citas de Microsoft Clarity.** Disponible desde mayo, pero no estaba en el repositorio. Es gratis y muestra cuántas veces citan tus páginas las respuestas que se apoyan en la búsqueda de Microsoft, qué páginas, con qué consultas y qué parte de tus visitas llega desde la IA. [Fuente](https://clarity.microsoft.com/blog/citations-now-generally-available/)
 - **Transición de NOARCHIVE y NOCACHE** (15 de diciembre). Si los usas, Bing Webmaster Tools te deja fijar una preferencia temporal de grounding mientras pones las nuevas metaetiquetas. Plazo: 1 de marzo de 2027. [Fuente](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/)
 - **Web IQ** (17 de noviembre). Es el servicio con el que Microsoft da búsqueda web a agentes de terceros, y ya está disponible para todos los clientes de Azure. Con `ai-grounding:disallowextended` te quedas fuera de él, pero sigues en Copilot. [Fuente](https://blogs.bing.com/webiq/2026/11/web-iq-is-now-broadly-available-build-better-agents-that-keep-up-with-the-world/)
 
@@ -36,6 +38,7 @@ Qué ha cambiado en el GEO desde la revisión anterior del repositorio. Cada pun
 - Nueve papers que no estaban en el repositorio (de octubre a diciembre), entre ellos uno que publica páginas reales para ver si el GEO de laboratorio funciona en la web real (LIVE-GEO) y otro sobre cómo la ubicación cambia lo que citan ChatGPT y Gemini. Resumidos en [datos/estado-de-la-investigacion.md](datos/estado-de-la-investigacion.md).
 - **Francia, tres meses después:** las búsquedas con AI Overview pierden un 24,4 % neto de CTR (Ahrefs).
 - **Tráfico de IA:** el 0,60 % de las visitas en noviembre, frente al 26,57 % de los buscadores (Ahrefs).
+- **Pero convierte mejor:** en las tiendas online de EE. UU., las visitas desde la IA convirtieron un 72 % mejor que el resto en el Cyber Monday de 2026, frente al 17 % de 2025 (Adobe). [Fuente](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record)
 
 ## Noviembre de 2026 (revisión del 10 de noviembre)
 
